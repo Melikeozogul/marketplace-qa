@@ -1,0 +1,7 @@
+pytest
+requests
+playwright
+python-dotenv
+pytest-cov
+allure-pytest
+jsonschema
